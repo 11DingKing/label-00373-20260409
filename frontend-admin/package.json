@@ -1,0 +1,31 @@
+{
+  "name": "supply-chain-management",
+  "version": "1.0.0",
+  "description": "供应链管理系统",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5",
+    "ant-design-vue": "^4.2.1",
+    "pinia": "^2.1.7",
+    "axios": "^1.6.2",
+    "@ant-design/icons-vue": "^7.0.1",
+    "dayjs": "^1.11.10"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0",
+    "vitest": "^1.2.0",
+    "@vue/test-utils": "^2.4.3",
+    "jsdom": "^23.0.1",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.6"
+  }
+}
